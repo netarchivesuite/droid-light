@@ -1,0 +1,105 @@
+[
+  {
+    "file": "not-x-fmt-224_HTML_fragment_starting_with_a_style_element.html",
+    "mustNotBe": "x-fmt/224",
+    "sizeBytes": 319,
+    "sourceRepository": "https://github.com/foundation/foundation-sites",
+    "sourceCommit": "npm package foundation-sites@6.8.1 (registry tarball; the package records no git commit)",
+    "originalPath": "docs/assets/partials/interchange-large.html",
+    "license": "MIT (npm package foundation-sites@6.8.1, \"license\" field in package.json)",
+    "reason": "HTML fragment (no <html> or doctype) that starts with a <style> element; the CSS rules inside it matched the CSS signatures",
+    "resultsBeforeTheFix": [
+      "x-fmt/224"
+    ],
+    "sha256": "bfa50640e6cbb0a3691ac3ab5909f37c5032382ad89b981839407aa2e119d736"
+  },
+  {
+    "file": "not-x-fmt-224_HTML_fragment_starting_with_head_and_style.html",
+    "mustNotBe": "x-fmt/224",
+    "sizeBytes": 34837,
+    "sourceRepository": "https://github.com/foundation/foundation-sites",
+    "sourceCommit": "npm package foundation-sites@6.8.1 (registry tarball; the package records no git commit)",
+    "originalPath": "docs/assets/partials/sticky-nav.html",
+    "license": "MIT (npm package foundation-sites@6.8.1, \"license\" field in package.json)",
+    "reason": "HTML fragment (no <html> or doctype) that starts with <head> and a <style> element; the CSS rules inside it matched the CSS signatures",
+    "resultsBeforeTheFix": [
+      "x-fmt/224"
+    ],
+    "sha256": "e214c97c695ab191014164618ea54c29aa335f9bd37176eb1462014cf245f270"
+  },
+  {
+    "file": "not-x-fmt-224_HTML_page_with_a_style_element.html",
+    "mustNotBe": "x-fmt/224",
+    "sizeBytes": 1177,
+    "sourceRepository": "https://github.com/foundation/foundation-sites",
+    "sourceCommit": "npm package foundation-sites@6.8.1 (registry tarball; the package records no git commit)",
+    "originalPath": "test/visual/grid/nesting.html",
+    "license": "MIT (npm package foundation-sites@6.8.1, \"license\" field in package.json)",
+    "reason": "HTML page with a <style> element in its head; CSS was reported after HTML",
+    "resultsBeforeTheFix": [
+      "fmt/471",
+      "x-fmt/224",
+      "fmt/96"
+    ],
+    "sha256": "ec21e3a24710b7f42d3680f178e9339430eb129ceb2d88adee2d8d65ec7b7f36"
+  },
+  {
+    "file": "not-x-fmt-224_JavaScript_with_top_and_left_object_literals.js",
+    "mustNotBe": "x-fmt/224",
+    "sizeBytes": 6828,
+    "sourceRepository": "https://github.com/jquery/jquery",
+    "sourceCommit": "npm package jquery@3.7.1 (registry tarball; the package records no git commit)",
+    "originalPath": "src/offset.js",
+    "license": "MIT (npm package jquery@3.7.1, \"license\" field in package.json)",
+    "reason": "JavaScript (jQuery offset code) with object literals such as { top: ..., left: ... }, which look like CSS declarations",
+    "resultsBeforeTheFix": [
+      "x-fmt/423",
+      "x-fmt/224"
+    ],
+    "sha256": "d016a9dbceb45452ce22525a5f6ea3a99f4f8ee7b231e4445256074ea8b78894"
+  },
+  {
+    "file": "not-x-fmt-224_JavaScript_with_jQuery_animation_properties.js",
+    "mustNotBe": "x-fmt/224",
+    "sizeBytes": 2656,
+    "sourceRepository": "https://github.com/jquery/jquery-ui",
+    "sourceCommit": "npm package jquery-ui@1.13.2 (registry tarball; the package records no git commit)",
+    "originalPath": "ui/effects/effect-bounce.js",
+    "license": "MIT (npm package jquery-ui@1.13.2, \"license\" field in package.json)",
+    "reason": "JavaScript (jQuery UI effect) with animation property objects that look like CSS declarations",
+    "resultsBeforeTheFix": [
+      "x-fmt/423",
+      "x-fmt/224"
+    ],
+    "sha256": "1271132509338152c7c64d6aeeb6aa7312e0943e6f52af99b7d085f333179ec5"
+  },
+  {
+    "file": "not-x-fmt-224_JavaScript_with_CSS_media_query_strings.js",
+    "mustNotBe": "x-fmt/224",
+    "sizeBytes": 9592,
+    "sourceRepository": "https://github.com/foundation/foundation-sites",
+    "sourceCommit": "npm package foundation-sites@6.8.1 (registry tarball; the package records no git commit)",
+    "originalPath": "js/foundation.util.mediaQuery.js",
+    "license": "MIT (npm package foundation-sites@6.8.1, \"license\" field in package.json)",
+    "reason": "JavaScript that builds CSS media queries in strings",
+    "resultsBeforeTheFix": [
+      "x-fmt/423",
+      "x-fmt/224"
+    ],
+    "sha256": "4f5f175731bd1cd7cfe2041ffd2f984467337d95b93c2b07730e08e1f9354f7a"
+  },
+  {
+    "file": "not-x-fmt-224_JavaScript_module_with_a_long_licence_header.js",
+    "mustNotBe": "x-fmt/224",
+    "sizeBytes": 5039,
+    "sourceRepository": "https://github.com/twbs/bootstrap",
+    "sourceCommit": "npm package bootstrap@5.3.3 (registry tarball; the package records no git commit)",
+    "originalPath": "js/src/toast.js",
+    "license": "MIT (npm package bootstrap@5.3.3, \"license\" field in package.json)",
+    "reason": "JavaScript ES module with a long licence header; no JavaScript signature matches it, and CSS was the only result",
+    "resultsBeforeTheFix": [
+      "x-fmt/224"
+    ],
+    "sha256": "e0c9a39b9ffd6addd94afdf9db35572ae72ae3943d694105a11ec1e6462c0a90"
+  }
+]

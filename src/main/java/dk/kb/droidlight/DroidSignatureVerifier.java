@@ -75,12 +75,12 @@ import java.util.*;
  * alone is linear-ish in file size, not exponential in fragment-chain depth.
  *
  * This correction, plus the earlier ones, has been validated against:
- *   - A real MP3 with a large ID3v2 tag -> correctly identified as fmt/134.
- *   - A synthetic GIF89a file (multi-ByteSequence AND) -> correctly fmt/4.
- *   - A real ODP file -> correctly finds x-fmt/263 (ZIP) but not fmt/1754 (ODF,
+ *   - A real MP3 with a large ID3v2 tag -&gt; correctly identified as fmt/134.
+ *   - A synthetic GIF89a file (multi-ByteSequence AND) -&gt; correctly fmt/4.
+ *   - A real ODP file -&gt; correctly finds x-fmt/263 (ZIP) but not fmt/1754 (ODF,
  *     which needs container signatures - out of scope, confirmed via real DROID).
- *   - The original hang-triggering WebP file -> no hang, no false match.
- *   - A real 180MB MP3 (the file that motivated this rewrite) -> see below.
+ *   - The original hang-triggering WebP file -&gt; no hang, no false match.
+ *   - A real 180MB MP3 (the file that motivated this rewrite) -&gt; see below.
  *
  * PERFORMANCE: still not a goal of this version - naive O(window) scans throughout.
  * Confirmed slower than real DROID on large files. Deferred, as agreed.
